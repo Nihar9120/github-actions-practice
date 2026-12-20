@@ -1,4 +1,4 @@
-# Github action practice
+# Github Action Practice
 
 ## Concept
 
